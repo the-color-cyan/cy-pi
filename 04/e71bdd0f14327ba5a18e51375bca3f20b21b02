@@ -1,0 +1,16 @@
+package-lock.json
+  h_441bd1542c405a 14-16,421-423,427-428,435-437,443-444,460-462,473-475,479-483,493,622-624,635-637,645-647,655-657,2004-2013
+package.json
+  h_441bd1542c405a 53-55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "04e71bdd0f14327ba5a18e51375bca3f20b21b02",
+  "prompts": {},
+  "humans": {
+    "h_441bd1542c405a": {
+      "author": "cyan <cyan@cyan.fish>"
+    }
+  }
+}
