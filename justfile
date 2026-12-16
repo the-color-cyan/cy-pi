@@ -20,6 +20,7 @@ pi-home *args:
 benchmark *args:
     node scripts/pi-extension-startup-benchmark.mjs {{args}}
 
+# Overlay settings.managed.json onto local settings.json; managed values win.
 reconcile-settings:
     ./scripts/reconcile-settings.sh
 
