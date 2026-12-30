@@ -1,7 +1,7 @@
 {
     "defaultProvider": "openai-codex",
     "defaultModel": "gpt-6.2-sol",
-    "defaultThinkingLevel": "high",
+    "defaultThinkingLevel": "medium",
     "theme": "rose-pine",
     "subagents": {
         "asyncByDefault": true,
@@ -12,11 +12,11 @@
         },
         "agentOverrides": {
             "oracle": {
-                "model": "openai-codex/gpt-6-astra",
+                "model": "openai-codex/gpt-6.3-astra",
                 "thinking": "high"
             },
             "planner": {
-                "model": "openai-codex/gpt-6-astra",
+                "model": "openai-codex/gpt-6.3-astra",
                 "thinking": "high"
             },
             "reviewer": {
