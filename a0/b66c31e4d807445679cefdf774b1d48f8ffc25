@@ -1,0 +1,18 @@
+extensions/pi-permission-system/config.json
+  h_441bd1542c405a 2-50,52-55
+pi-subagents/last-seen-version.json
+  h_441bd1542c405a 2
+pi-web-access/last-seen-version.json
+  h_441bd1542c405a 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a0b66c31e4d807445679cefdf774b1d48f8ffc25",
+  "prompts": {},
+  "humans": {
+    "h_441bd1542c405a": {
+      "author": "cyan <cyan@cyan.fish>"
+    }
+  }
+}
