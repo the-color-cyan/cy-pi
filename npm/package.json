@@ -8,7 +8,7 @@
     "@vigolium/piolium": "^0.0.15",
     "@xynogen/pix-themes": "^1.0.7",
     "@zenobius/pi-rose-pine": "^0.0.2",
-    "pi-ask-user": "^0.17.2",
+    "pi-ask-user": "^0.19.0",
     "pi-btw": "^0.10.1",
     "pi-chrome": "^0.15.46",
     "pi-claude-bridge": "^0.13.3",
