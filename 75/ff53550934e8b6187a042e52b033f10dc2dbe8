@@ -1,0 +1,18 @@
+pi-subagents/last-seen-version.json
+  h_441bd1542c405a 2
+pi-web-access/last-seen-version.json
+  h_441bd1542c405a 1
+settings.managed.json
+  h_441bd1542c405a 87-88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "75ff53550934e8b6187a042e52b033f10dc2dbe8",
+  "prompts": {},
+  "humans": {
+    "h_441bd1542c405a": {
+      "author": "cyan <cyan@cyan.fish>"
+    }
+  }
+}
