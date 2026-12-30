@@ -1,0 +1,16 @@
+npm/package-lock.json
+  h_441bd1542c405a 15,3947-3949
+npm/package.json
+  h_441bd1542c405a 11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "39ea7a4a8149e4ee7249c30e9ed45b8f95f5a8b4",
+  "prompts": {},
+  "humans": {
+    "h_441bd1542c405a": {
+      "author": "cyan <cyan@cyan.fish>"
+    }
+  }
+}
