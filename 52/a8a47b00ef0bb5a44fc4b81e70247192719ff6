@@ -1,0 +1,14 @@
+settings.managed.json
+  h_441bd1542c405a 4,15,19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "52a8a47b00ef0bb5a44fc4b81e70247192719ff6",
+  "prompts": {},
+  "humans": {
+    "h_441bd1542c405a": {
+      "author": "cyan <cyan@cyan.fish>"
+    }
+  }
+}
